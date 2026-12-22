@@ -10,9 +10,10 @@ footer { border-top: 1px solid var(--linha); margin-top: 32px; }
 a { color: var(--cor); }
 header a { text-decoration: none; }
 h1 { font-size: 34px; line-height: 1.2; margin: 24px 0 8px; }
-h2 { font-size: 22px; margin: 36px 0 8px; }
-h3 { font-size: 18px; margin: 24px 0 4px; }
-p { margin: 0 0 12px; }
-li { margin-bottom: 8px; }
+h2 { font-size: 22px; margin: 48px 0 12px; padding-top: 24px; border-top: 1px solid var(--linha); }
+h3 { font-size: 18px; margin: 36px 0 8px; }
+p { margin: 0 0 18px; }
+ul, ol { margin: 0 0 20px; padding-left: 24px; }
+li { margin-bottom: 14px; }
 .data, .nota { color: var(--suave); font-size: 15px; }
 .nota { margin-top: 36px; }
